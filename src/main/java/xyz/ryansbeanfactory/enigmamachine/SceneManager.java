@@ -1,7 +1,9 @@
 package xyz.ryansbeanfactory.enigmamachine;
 
+import javafx.scene.Scene;
 import javafx.stage.Screen;
 import javafx.stage.Stage;
+import xyz.ryansbeanfactory.enigmamachine.splash.SplashScreen;
 
 public class SceneManager {
 
@@ -12,7 +14,7 @@ public class SceneManager {
         application = EnigmaMachineApplication.getInstance();
     }
 
-    private static SceneManager getInstance() {
+    public static SceneManager getInstance() {
         return instance = instance == null ?
                 new SceneManager() :
                 instance;
@@ -32,5 +34,11 @@ public class SceneManager {
     public void showLanding() {
         Stage stage = application.getPrimaryStage();
         configureStage(stage);
+
+        SplashScreen splash = new SplashScreen();
+        Scene scene = new Scene(splash);
+
+        stage.setScene(scene);
+        stage.show();
     }
 }
