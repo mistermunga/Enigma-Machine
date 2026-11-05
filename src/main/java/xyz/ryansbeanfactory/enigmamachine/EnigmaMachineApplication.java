@@ -24,5 +24,7 @@ public class EnigmaMachineApplication extends Application {
     public void start(Stage primaryStage) throws Exception {
         instance = this;
         this.primaryStage = primaryStage;
+
+        SceneManager.getInstance().showLanding();
     }
 }
