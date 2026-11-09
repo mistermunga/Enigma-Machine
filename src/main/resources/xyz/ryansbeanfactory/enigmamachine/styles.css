@@ -1,0 +1,89 @@
+.root {
+    -fx-base: #f3ecdc;
+    -fx-control-inner-background: #fffdf8;
+    -fx-control-inner-background-alt: #fffdf8;
+    -fx-accent: #1b1b1b;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-background-color: #e6dcc6;
+    -fx-alignment: top-center;
+}
+
+.island {
+    -fx-background-color: #faf6ec;
+    -fx-background-radius: 20;
+    -fx-border-color: #d6c9a8;
+    -fx-border-width: 2;
+    -fx-border-radius: 20;
+    -fx-padding: 12;
+}
+
+.button {
+    -fx-background-color: #fffdf8;
+    -fx-background-radius: 1000;
+    -fx-border-color: #1b1b1b;
+    -fx-border-width: 2;
+    -fx-border-radius: 1000;
+    -fx-text-fill: #1b1b1b;
+    -fx-font-weight: bold;
+    -fx-padding: 5 16;
+    -fx-cursor: hand;
+}
+.button:hover   { -fx-background-color: #ece3d0; }
+.button:pressed { -fx-background-color: #1b1b1b; -fx-text-fill: #fffdf8; }
+
+.enigma-key-in, .enigma-key-out {
+    -fx-min-width: 40; -fx-max-width: 40;
+    -fx-min-height: 40; -fx-max-height: 40;
+    -fx-padding: 0;
+    -fx-alignment: center;
+    -fx-background-color: #fffdf8;
+    -fx-background-radius: 1000;
+    -fx-border-color: #1b1b1b;
+    -fx-border-width: 3;
+    -fx-border-radius: 1000;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b1b1b;
+}
+.enigma-key-out:lit { -fx-background-color: #ffe27a; }
+
+.enigma-socket {
+    -fx-alignment: center;
+    -fx-background-color: #fffdf8;
+    -fx-background-radius: 1000;
+    -fx-border-color: #1b1b1b;
+    -fx-border-width: 3;
+    -fx-border-radius: 1000;
+    -fx-text-fill: #1b1b1b;
+}
+.enigma-socket:plugged { -fx-background-color: #1b1b1b; -fx-text-fill: #fffdf8; }
+.enigma-socket:pending { -fx-background-color: #e6dcc6; }
+
+.enigma-window {
+    -fx-background-color: #1b1b1b;
+    -fx-background-radius: 14;
+    -fx-text-fill: #faf6ec;
+    -fx-alignment: center;
+    -fx-padding: 2 18;
+    -fx-min-width: 64;
+}
+
+.combo-box-base {
+    -fx-background-color: #fffdf8;
+    -fx-background-radius: 12;
+    -fx-border-color: #1b1b1b;
+    -fx-border-width: 2;
+    -fx-border-radius: 12;
+}
+
+.list-view, .scroll-pane {
+    -fx-background-color: #fffdf8;
+    -fx-background-radius: 12;
+    -fx-padding: 6;
+}
+.list-view { -fx-pref-height: 90; }
+.list-cell { -fx-background-color: transparent; }
+
+.scroll-pane { -fx-max-height: 56; }
+.scroll-pane > .viewport { -fx-background-color: transparent; }
