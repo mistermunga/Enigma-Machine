@@ -3,7 +3,9 @@ package xyz.ryansbeanfactory.enigmamachine;
 import javafx.scene.Scene;
 import javafx.stage.Screen;
 import javafx.stage.Stage;
+import xyz.ryansbeanfactory.enigmamachine.internals.EnigmaMachine;
 import xyz.ryansbeanfactory.enigmamachine.splash.SplashScreen;
+import xyz.ryansbeanfactory.enigmamachine.ui.MachineInterface;
 
 public class SceneManager {
 
@@ -21,13 +23,7 @@ public class SceneManager {
     }
 
     private void configureStage(Stage stage) {
-        var bounds = Screen.getPrimary().getVisualBounds();
-
-        stage.setX(bounds.getMinX());
-        stage.setY(bounds.getMinY());
-        stage.setWidth(bounds.getWidth());
-        stage.setHeight(bounds.getHeight());
-
+        stage.setMaximized(true);
         stage.setResizable(false);
     }
 
@@ -38,6 +34,16 @@ public class SceneManager {
         SplashScreen splash = new SplashScreen();
         Scene scene = new Scene(splash);
 
+        stage.setScene(scene);
+        stage.show();
+    }
+
+    public void showMachine() {
+        Stage stage = application.getPrimaryStage();
+        configureStage(stage);
+
+        MachineInterface machine = new MachineInterface(new EnigmaMachine());
+        Scene scene = new Scene(machine);
         stage.setScene(scene);
         stage.show();
     }
