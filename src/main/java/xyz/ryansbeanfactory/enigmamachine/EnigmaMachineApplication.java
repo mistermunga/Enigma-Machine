@@ -25,6 +25,6 @@ public class EnigmaMachineApplication extends Application {
         instance = this;
         this.primaryStage = primaryStage;
 
-        SceneManager.getInstance().showLanding();
+        SceneManager.getInstance().showMachine();
     }
 }
