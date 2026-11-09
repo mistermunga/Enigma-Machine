@@ -100,4 +100,12 @@ public class RotorAssembly {
                 rightRotor.getPosition()
         };
     }
+
+    public int[] getRingSettings() {
+        return new int[] {
+                leftRotor.getRingSetting(),
+                middleRotor.getRingSetting(),
+                rightRotor.getRingSetting()
+        };
+    }
 }
