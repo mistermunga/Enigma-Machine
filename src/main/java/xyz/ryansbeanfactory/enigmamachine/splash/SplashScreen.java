@@ -1,9 +1,9 @@
 package xyz.ryansbeanfactory.enigmamachine.splash;
 
-import javafx.scene.Scene;
 import javafx.scene.control.Label;
 import javafx.scene.layout.VBox;
 
+@Deprecated
 public class SplashScreen extends VBox {
 
     public SplashScreen() {
